@@ -1,1 +1,1 @@
-# b2-customer-churn-classifier
+# IT Knowledge Assistant (RAG)
